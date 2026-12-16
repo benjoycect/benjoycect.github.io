@@ -207,7 +207,6 @@
         transition: border-color 0.35s ease;
       }
       /* everything else — slightly dimmed */
-      .lights-off .section-label,
       .lights-off .card--secondary .card__title,
       .lights-off .card__desc,
       .lights-off .util-card__title,
@@ -236,7 +235,6 @@
       .card--featured {
         transition: border-color 0.35s ease;
       }
-      .section-label,
       .card--secondary .card__title,
       .card__desc,
       .util-card__title,
@@ -279,17 +277,6 @@
     /* ── UTILITIES ── */
     .utilities {
       padding: 0 var(--pad-mobile) 80px;
-    }
-
-    /* shared label style */
-    .section-label {
-      font-family: 'Urbanist', sans-serif;
-      font-weight: 600;
-      font-size: 0.75rem;
-      color: var(--green);
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 24px;
     }
 
     /* ── CARDS (base) ── */
@@ -355,9 +342,6 @@
       transition: opacity 0.2s;
     }
     .util-card:hover { opacity: 0.75; }
-    .section-label + .util-card {
-      border-top: 1px solid rgba(157, 179, 160, 0.15);
-    }
     .util-card__icon {
       color: var(--green);
       opacity: 0.5;
@@ -537,8 +521,6 @@
 
 <!-- Case Studies -->
 <section class="case-studies">
-  <p class="section-label animate-in" style="transition-delay: 480ms">Case Studies</p>
-
   <a href="case-best-buy-seller-experience.html" class="card card--featured animate-in" style="transition-delay: 560ms">
     <h2 class="card__title">Steering Best Buy's seller experience</h2>
     <p class="card__desc">Using a game-design perspective to motivate marketplace sellers and improve the experience for their customers.</p>
